@@ -1,10 +1,7 @@
 # Our Journal
 
-***
-
 Here you can see the progress of our Project: Which features we have got planned, implemented or discarded.
 
-***
 | Date | Content | Done so far| Plans |
 | :---: | :---: | :---: | :---: |
 | 2. Oct | Meeting the customer | Gathering requirements | Brainstorm design ideas, get an overview firebase/other options|
