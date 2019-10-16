@@ -5,7 +5,8 @@
 Here you can see the progress of our Project: Which features we have got planned, implemented or discarded.
 
 ***
-| Date | Content | Details|
-| :---: | :---: | :---: |
-| 2. Oct | Meeting the customer | Gathered some of the requirements |
-| 9. Oct | Presenting first design ideas | ![](https://github.com/scg-unibe-ch/ese2019-team1/blob/master/Ionic4FirebaseUserNameLogin/Pictures%20and%20uploads/Designideas_ESE.jpg)|
+| Date | Content | Done so far| Plans |
+| :---: | :---: | :---: | :---: |
+| 2. Oct | Meeting the customer | Gathering requirements | Brainstorm design ideas, get an overview firebase/other options|
+| 9. Oct | Presenting first design ideas | ![](https://github.com/scg-unibe-ch/ese2019-team1/blob/master/Ionic4FirebaseUserNameLogin/Pictures%20and%20uploads/Designideas_ESE.jpg)| get started |
+|16. Oct | _blubb_ | Implemented several designs and branches (one with firebase, one with own DB). Decided to use version with firebase and Leila's design. | Registration is the same for all. After signing up/in the user sees the homepage for "customers". Within the personal profile there will be an option to provide services. |
