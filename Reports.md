@@ -17,5 +17,5 @@ We added a development-branch where we directly merge our changes into and then 
 
 ## 13. November 2019
 ### Challenges and risks:  
-**Documenting our project** properly has been difficult so far. 
+
 ### Learning outcomes:
