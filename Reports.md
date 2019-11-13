@@ -18,5 +18,5 @@ We decided to try using the git feature "project" to keep track of our tasks.
 
 ## 13. November 2019
 ### Challenges and risks:  
-
+How to manage asynchronous calls to firebase/firestore.
 ### Learning outcomes:
