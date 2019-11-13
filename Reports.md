@@ -14,6 +14,7 @@ Use slack for communication.
 **Deciding on a new feature** is not trivial: since we are not very experienced in building whole projects, we don't know what a reasonable workload / feature is.
 ### Learning outcomes:  
 We added a development-branch where we directly merge our changes into and then decide all together during our weekly meeting what to add into the master.
+We decided to try using the git feature "project" to keep track of our tasks.
 
 ## 13. November 2019
 ### Challenges and risks:  
