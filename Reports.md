@@ -18,5 +18,12 @@ We decided to try using the git feature "project" to keep track of our tasks.
 
 ## 13. November 2019
 ### Challenges and risks:  
-How to manage asynchronous calls to firebase/firestore.
+How to manage asynchronous calls to **firebase/firestore**.  
+Keeping up with the **documentation** has proven tricky. Formalizing what happened at our meetings and what has been discussed / decided remains complicated.
+### Learning outcomes:
+?  
+Just put down something - it doesn't need to be perfect or coherent all of the time.
+
+## 27. November 2019
+### Challenges and risks:
 ### Learning outcomes:
