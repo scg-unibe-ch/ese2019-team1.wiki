@@ -21,11 +21,12 @@ We decided to try using the git feature "project" to keep track of our tasks.
 How to manage asynchronous calls to **firebase/firestore**.  
 Keeping up with the **documentation** has proven tricky. Formalizing what happened at our meetings and what has been discussed / decided remains complicated.
 ### Learning outcomes:
-?  
+? ask Ädu  
 Just put down something - it doesn't need to be perfect or coherent all of the time.
 
 ## 27. November 2019
 ### Challenges and risks:  
 **Routing** does not always work. We have had a "bug" that the project wouldn't compile directly, but if you add a
 empty line or a space in app-routing.module.ts it works.
+**LifeHook** ask Ädu  
 ### Learning outcomes:
