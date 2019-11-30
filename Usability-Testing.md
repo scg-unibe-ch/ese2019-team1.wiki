@@ -1,3 +1,4 @@
+![](https://github.com/scg-unibe-ch/ese2019-team1/blob/development/EMA/ProjectDocumentation/UsabilityTesting.jpg)
 ## Tasklist 1 ##
 |Tasks|Feedback|
 |-----|---------|
