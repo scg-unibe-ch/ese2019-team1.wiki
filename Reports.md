@@ -30,3 +30,7 @@ Just put down something - it doesn't need to be perfect or coherent all of the t
 empty line or a space in app-routing.module.ts it works.
 **LifeHook** ask Ädu  
 ### Learning outcomes:
+
+## 11. December 2019
+### Challenges and risks:
+### Learning outcomes:
