@@ -33,6 +33,6 @@ Use @ts-ignore to get rid of the error messages (after compiling was successful)
 
 ## 11. December 2019
 ### Challenges and risks:
-Keeping up with the deadline forces us to prioritize on tasks.
+Working towards a deadline forces us to prioritize our tasks.
 ### Learning outcomes:  
 Trying to quickly implement another little thing/functionality often does not work, because the little thing turns out to be a big thing. Just keep what works and clean up the project. Don't try to squish a ton of new things in.
